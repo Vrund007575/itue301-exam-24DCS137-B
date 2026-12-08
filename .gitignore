@@ -3,3 +3,6 @@
 **/.env
 frontend/dist/
 .DS_Store
+*.doc
+*.docx
+*.pdf
